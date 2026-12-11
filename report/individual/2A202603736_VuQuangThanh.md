@@ -2,7 +2,7 @@
 
 - Họ tên: Vũ Quang Thanh
 - MSSV: 2A202603736
-- Repo: `K5-L3-Track4-DAY25-VuQuangThanh-2A202603736-ROBOT` (local git)
+- Repo: https://github.com/thanhvu101/K5-L3-Track4-DAY25-VuQuangThanh-2A202603736-ROBOT
 
 Lấy số đo từ `results.json` và `results/*.csv`. Với phép tính tay, ghi công thức và tham số đã dùng. Mọi kết quả là mô phỏng numpy 2D của lab. Khi so sánh hay xếp hạng, ghi rõ **metric** (tỉ lệ tới đích, thời gian TB, CTE rms, khoảng hở nhỏ nhất...) và **điều kiện** (`v_ref` m/s, `l_d` m, bề rộng hành lang m).
 
